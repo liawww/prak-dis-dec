@@ -13,7 +13,6 @@ STS (Standard/Short-Term Support): Berisi pembaruan cepat dan fitur terbaru (ble
 
 LTS (Long-Term Support): Berfokus pada stabilitas, keamanan, dan dukungan jangka panjang (digunakan pada praktikum ini).
 
-![Proses unduh YugabyteDB di WSL](assets/00-download-yugabytedb.png)
 <img src="img/00-download-yugabytedb.png" width="700"><br>
 
 ## 1. Instalasi
