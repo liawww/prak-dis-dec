@@ -62,20 +62,20 @@ Mengaktifkan variabel *environment* pada *shell* aktif dengan `source` dan mengu
 Klaster yang dibuat terdiri atas 3 nodes. Masing-masing akan menyimpan data di
 $HOME/var/ dengan direktori di: node1, node2, dan node3
 
-2.1 Node 1
+### 2.1 Node 1
 
 <img src="img/02-1-start-node1.png" width="700"><br>
-status
+status<br>
 <img src="img/02-2-status-node1.png" width="700"><br>
 
-2.2 Node 2
+### 2.2 Node 2
 <img src="img/02-3-start-node2.png" width="700"><br>
-status
+status<br>
 <img src="img/02-4-status-node2.png" width="700"><br>
 
-2.3 Node 3
+### 2.3 Node 3
 <img src="img/02-5-start-node3.png" width="700"><br>
-status
+status<br>
 <img src="img/02-6-status-node3.png" width="700"><br>
 
 
